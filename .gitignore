@@ -1,0 +1,53 @@
+# dependencies
+/node_modules
+
+# production build
+/build
+/dist
+
+# local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# misc
+.DS_Store
+*.pem
+*.log
+*.lock
+*.pid
+*.seed
+*.tgz
+*.zip
+
+# editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# test coverage
+/coverage
+
+# cache
+/.eslintcache
+/.parcel-cache
+/.turbo
+/.next
+/.cache
+/.vite
+
+# temporary files
+tmp/
+temp/
+
+# firebase / aws credentials (if any)
+firebase-debug.log
+aws-exports.js
+
+# optional: if you use Yarn Plug'n'Play
+.pnp.*
